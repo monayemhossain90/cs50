@@ -1,0 +1,25 @@
+## Used HTML tags
+
+1. <nav>
+2. <div>
+3. <a>
+4. <ul>
+5. <footer>
+6. <li>
+7. <h1>
+8. <main>
+9. <p>
+10. <form>
+
+## Used CSS properties
+1. display
+2. flex
+3. font-size
+4. color
+5. min-height
+
+## How I chose to use JavaScript in this project?
+JavaScript was used to find the footer element and dynamically insert the current year, ensuring the copyright information is always up-to-date.
+
+## How I chose to use Bootstrap in this project?
+Bootstrap was used to quickly create a responsive navigation bar and a grid system that centers the content and adapts its layout to different screen sizes.

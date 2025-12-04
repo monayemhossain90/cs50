@@ -1,0 +1,65 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fdfdfd;
+    color: #333;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar {
+    border-bottom: 1px solid #eee;
+    background-color: #fff !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #000 !important;
+}
+
+.nav-link {
+    color: #555;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.container {
+    max-width: 800px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.2rem; }
+
+footer {
+    border-top: 1px solid #eee;
+    background-color: #fff !important;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.blog-post h2 a {
+    text-decoration: none;
+    color: #222;
+}
+.blog-post h2 a:hover {
+    text-decoration: underline;
+    color: #000;
+}

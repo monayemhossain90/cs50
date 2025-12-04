@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvard Poops - What's Happening at Harvard</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">💩</span>
+                <span class="logo-text">harvardpoops</span>
+            </div>
+            <nav class="desktop-nav">
+                <a href="/events" class="nav-link">Events</a>
+                <a href="/about" class="nav-link">About</a>
+                <a href="/admin" class="nav-link nav-link-admin">Admin</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">What's Happening Tonight</h1>
+                <p class="hero-date" id="current-date">Thursday, November 20, 2025</p>
+                <p class="hero-subtitle">Your go-to source for events at Harvard</p>
+            </div>
+        </section>
+
+        <!-- Filter Pills -->
+        <section class="filter-section">
+            <div class="filter-pills">
+                <button class="filter-pill active" data-filter="all">
+                    <span class="pill-icon">🎯</span>
+                    <span class="pill-label">All</span>
+                </button>
+                <button class="filter-pill" data-filter="upcoming">
+                    <span class="pill-icon">⏰</span>
+                    <span class="pill-label">Upcoming</span>
+                </button>
+                <button class="filter-pill" data-filter="official">
+                    <span class="pill-icon">🎉</span>
+                    <span class="pill-label">Official</span>
+                </button>
+                <button class="filter-pill" data-filter="partner">
+                    <span class="pill-icon">🤝</span>
+                    <span class="pill-label">Partner</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Events Grid -->
+        <section class="events-section">
+            <div id="events-grid" class="events-grid">
+                <!-- Loading State -->
+                <div class="loading-container">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">Loading events...</p>
+                </div>
+            </div>
+
+            <!-- Empty State (Hidden by default, shown by JS when no events) -->
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <div class="empty-icon">📭</div>
+                <h3 class="empty-title">No events found</h3>
+                <p class="empty-text">Check back soon for upcoming events!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">💩 harvardpoops</span>
+                <p class="footer-tagline">where 💩 happens at harvard</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about" class="footer-link">About</a>
+                <a href="/rules" class="footer-link">Rules</a>
+                <a href="/submit-event" class="footer-link">Submit Event</a>
+                <a href="/admin" class="footer-link">Admin</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Harvard Poops. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="/" class="nav-item active">
+            <span class="icon">🏠</span>
+            <span class="label">Home</span>
+        </a>
+        <a href="/events" class="nav-item">
+            <span class="icon">📅</span>
+            <span class="label">Events</span>
+        </a>
+        <a href="/featured" class="nav-item">
+            <span class="icon">✨</span>
+            <span class="label">Featured</span>
+        </a>
+        <a href="/admin" class="nav-item">
+            <span class="icon">👤</span>
+            <span class="label">Admin</span>
+        </a>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="/app.js"></script>
+    <script>
+        // Update current date
+        document.addEventListener('DOMContentLoaded', function() {
+            const dateElement = document.getElementById('current-date');
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const today = new Date();
+            dateElement.textContent = today.toLocaleDateString('en-US', options);
+        });
+    </script>
+</body>
+</html>

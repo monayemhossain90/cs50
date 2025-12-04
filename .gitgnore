@@ -1,0 +1,40 @@
+.venv
+
+# --- Object files ---
+*.o
+*.obj
+
+# --- Binaries / executables ---
+*.out
+*.exe
+*.app
+*.i*86
+*.x86_64
+*.hex
+hello  
+
+# --- Libraries ---
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# --- Precompiled headers ---
+*.gch
+*.pch
+
+# --- Build system files ---
+*.d
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# --- Temporary / backup files ---
+*~
+*.swp
+*.tmp
